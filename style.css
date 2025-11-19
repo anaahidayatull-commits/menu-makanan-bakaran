@@ -1,0 +1,93 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #fff7ef;
+    color: #333;
+}
+
+/* HEADER */
+header {
+    background-image: url('desain makanan.jpg');
+    background-size: cover;          /* perbaikan */
+    background-position: center;     /* perbaikan */
+    color: white;
+    padding: 100px;
+    text-align: center;
+}
+
+/* CONTAINER */
+.container {
+    width: 90%;
+    max-width: 1000px;
+    margin: auto;
+}
+
+h2 {
+    color: #d84315;
+    margin-top: 40px;
+}
+
+/* ----------------------------- */
+/* MENU CARDS MELEBAR KE KANAN  */
+/* ----------------------------- */
+.menu-grid {
+    display: flex;          /* ganti grid → flex agar melebar kanan */
+    gap: 20px;
+    overflow-x: auto;       /* kalau kebanyakan, bisa geser kanan */
+    padding-bottom: 10px;
+}
+
+/* HILANGKAN SCROLL BAR (opsional) */
+.menu-grid::-webkit-scrollbar {
+    display: none;
+}
+
+.card {
+    flex: 0 0 250px;        /* Card selalu melebar ke kanan */
+    background: white;
+    border-radius: 10px;
+    padding: 15px;
+    box-shadow: 0 3px 6px rgba(0,0,0,0.1);
+    text-align: center;
+}
+
+.card img {
+    width: 100%;
+    border-radius: 10px;
+}
+
+/* WA BUTTON */
+.wa-btn {
+    display: block;
+    width: 100%;
+    background: #25d366;
+    color: white;
+    padding: 15px;
+    text-align: center;
+    border-radius: 10px;
+    text-decoration: none;
+    font-size: 18px;
+    margin: 20px 0;
+}
+
+.wa-btn:hover {
+    background: #1ebd5a;
+}
+
+/* IFRAME */
+iframe {
+    width: 100%;
+    height: 300px;
+    border: none;
+    margin-top: 10px;
+    border-radius: 10px;
+}
+
+/* FOOTER */
+footer {
+    background: #d84315;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    margin-top: 40px;
+}
